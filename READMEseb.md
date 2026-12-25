@@ -14,9 +14,15 @@ http://en.wikiversity.org/wiki/BoomCode
 but it seems that the link does not work properly now  
 (10.01.2014, updated 20.11.2025)  
 
-Author:  
-Joseph Chen-Yu Wang joe@confucius.gnacademy.org  
-President, Globewide Network Academy - http://www.gnacademy.org/  
+Authors:
+
+Itamar Lichtenstadt - Hebrew University of Jerusalem
+
+Joseph Chen-Yu Wang joequant@hkphysics.hk (https://orcid.org/0009-0002-1288-8257)
+Research Scientist - Hong Kong Institute of Physics
+https://hkphysics.substack.com/
+https://www.linkedin.com/in/joseph-wang-8583a12/
+https://inspirehep.net/authors/1911835
 
 S.B. Physics - MIT - 1991 Ph.D. Astronomy - University of Texas at Austin  
 
